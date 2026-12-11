@@ -1,0 +1,6 @@
+{
+  "name": "Shadow of the Keep",
+  "description": "A 2D cinematic dungeon platformer featuring momentum-based parkour, ledge climbing, tactical sword parrying, timed iron gates, and dungeon hazards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
